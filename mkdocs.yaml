@@ -1,0 +1,15 @@
+INHERIT: mkdocs-base.yaml
+
+site_name: "Monitor VIP Customers Only: Dynatrace Mobile Lab"
+repo_name: "View Code on GitHub"
+repo_url: "https://github.com/abrahama2383/VIPandNonVIP"
+nav:
+  - "1. About": index.md
+  - "2. Getting started": 2-getting-started.md
+  - "3. Create the mobile app in Dynatrace": 3-create-mobile-app.md
+  - "4. Instrument the app": 4-instrument.md
+  - "5. Tag the user and the category": 5-tag-user-category.md
+  - "6. Monitor VIP users only": 6-vip-only.md
+  - "7. Control it with Firebase Remote Config": 7-remote-config.md
+  - "Resources": resources.md
+  - "What's next?": whats-next.md

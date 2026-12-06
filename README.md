@@ -1,5 +1,7 @@
 # VIP and Non-VIP Bank Demo
 
+**Hands-on lab:** [Monitor VIP Customers Only: Dynatrace Mobile Lab](https://abrahama2383.github.io/VIPandNonVIP/). It builds the tags `v1`, `v2.0` and `v3.0` step by step on Android and iOS. The lab source is in `docs/`.
+
 Two demo apps (iOS SwiftUI, Android Jetpack Compose) with the same flow: Login -> static Home page.
 
 Home has a **Services** list with 5 static pages: Transfer, Pay Bills, Top Up, Transaction History, Profile. Transfer, Pay Bills and Top Up have a button that only shows a success message; nothing is sent.
